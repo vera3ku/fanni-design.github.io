@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 16.26px;
+        letter-spacing: .01em;
+      }
+
+      .cls-2 {
+        letter-spacing: .55em;
+      }
+
+      .cls-3 {
+        font-size: 11.6px;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #4d4d4d;
+      }
+
+      .cls-5 {
+        font-family: SourceHanSansCN-Heavy-GBpc-EUC-H, 'Source Han Sans CN';
+        font-weight: 800;
+      }
+
+      .cls-6 {
+        letter-spacing: .55em;
+      }
+
+      .cls-7 {
+        letter-spacing: .52em;
+      }
+
+      .cls-8 {
+        letter-spacing: .53em;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-4" d="M269.49,53.65h-29.05v-8.49h29.05v8.49Zm0,6.03h-29.05v8.49h29.05v-8.49Zm0,14.51h-29.05v8.49h29.05v-8.49Z"/>
+    <path class="cls-4" d="M285.73,45.16v15.4l14.17-15.4h10.36l-14.92,16.59,7.14,10.01,7.78,10.92h-9.77l-11-14.81-3.76,4.19v10.63h-8.37V45.16h8.37Z"/>
+  </g>
+  <text class="cls-5" transform="translate(195.1 135.12)"><tspan class="cls-1"><tspan x="0" y="0">2026 (C) 眠三刻</tspan></tspan><tspan class="cls-3"><tspan class="cls-6" x="-125.97" y="21.75">ALL RIGH</tspan><tspan class="cls-7" x="-21" y="21.75">T</tspan><tspan class="cls-6" x="-7.51" y="21.75">S RESE</tspan><tspan class="cls-8" x="71.09" y="21.75">R</tspan><tspan class="cls-2" x="85.47" y="21.75">VED</tspan></tspan></text>
+</svg>
